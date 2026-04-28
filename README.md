@@ -23,3 +23,15 @@ Each CSV file contains the following columns:
 - `pressure_pa`: Pressure in Pascals
 - `valve_opening`: Valve position/opening percentage (%)
 - `pressure_psi`: Pressure in PSI 
+
+## Citation Requirement
+@article{CHEN2026131905,
+  title = {Hydraulic response enhancement in brake valve anomaly monitoring: An integrated hardware-in-the-loop and cyclic generative adversarial network},
+  journal = {Expert Systems with Applications},
+  volume = {316},
+  pages = {131905},
+  year = {2026},
+  issn = {0957-4174},
+  doi = {https://doi.org/10.1016/j.eswa.2026.131905},
+  author = {Yin Chen and Lin Lin and Hongze Ruan and Yong Chen and Shisheng Zhong and Lizheng Zu}
+}
